@@ -104,7 +104,7 @@ Any changes will be reflected on this page with an updated date.
 
 If you have any questions or concerns regarding this Privacy Policy, please contact us:
 
-- **Email:** waghmareshubham132@gmail.com  
+- **Email:** cs.dailybliss@outlook.com
 - **App Name:** SereneRise  
 - **Package Name:** `com.dailybliss.sunrise`
 
